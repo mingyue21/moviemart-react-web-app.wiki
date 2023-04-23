@@ -1,1 +1,1 @@
-![UML class](./UMLclass.png)
+![UML class](UMLclass.png)
